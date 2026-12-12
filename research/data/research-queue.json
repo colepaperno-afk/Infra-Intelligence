@@ -1,5 +1,2479 @@
 {
-  "schema_version": 2,
-  "items": [],
-  "excluded_items": []
+  "excluded_items": [
+    {
+      "affected_tickers": [
+        "INTC"
+      ],
+      "canonical_url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place",
+      "category": "robotics",
+      "event_type": "other",
+      "excerpt": "This week's guest, Nagesh Puppala, is GM of Physical AI & Robotics at Intel Corporation, where he leads strategy and execution. The post Put the right intelligence in the right place appeared first on The Robot Report .",
+      "exclusion_reason": "Relevance score is below the active-review threshold.",
+      "feed_url": "https://www.therobotreport.com/feed/",
+      "mentioned_companies": [
+        "Intel"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-04T23:33:53Z",
+      "publisher": "The Robot Report",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Identifies a publicly traded or named infrastructure company (+8).",
+        "Relevance score is below the active-review threshold."
+      ],
+      "relevance_score": 36,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "the-robot-report",
+      "source_url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+      "stable_id": "the-robot-report:https://www.therobotreport.com/?p=590418",
+      "title": "Put the right intelligence in the right place"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
+      "category": "robotics",
+      "event_type": "other",
+      "excerpt": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
+      "exclusion_reason": "Relevance score is below the active-review threshold.",
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-01T10:00:26Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Identifies a publicly traded or named infrastructure company (+8).",
+        "Relevance score is below the active-review threshold."
+      ],
+      "relevance_score": 36,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai",
+      "category": "robotics",
+      "event_type": "other",
+      "excerpt": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
+      "exclusion_reason": "Relevance score is below the active-review threshold.",
+      "feed_url": "https://www.therobotreport.com/feed/",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-11T22:37:08Z",
+      "publisher": "The Robot Report",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Relevance score is below the active-review threshold."
+      ],
+      "relevance_score": 28,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "the-robot-report",
+      "source_url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+      "stable_id": "the-robot-report:https://www.therobotreport.com/?p=590480",
+      "title": "The hidden data problem holding back physical AI"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots",
+      "category": "robotics",
+      "event_type": "other",
+      "excerpt": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. The post Why cataract surgery is an eye-opening challenge for robots appeared first on The Robot Report .",
+      "exclusion_reason": "Relevance score is below the active-review threshold.",
+      "feed_url": "https://www.therobotreport.com/feed/",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-11T18:52:13Z",
+      "publisher": "The Robot Report",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Relevance score is below the active-review threshold."
+      ],
+      "relevance_score": 28,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "the-robot-report",
+      "source_url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
+      "stable_id": "the-robot-report:https://www.therobotreport.com/?p=590409",
+      "title": "Why cataract surgery is an eye-opening challenge for robots"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/fiber-firm-exa-infrastructure-appoints-former-vodafone-uk-chief-ahmed-essam-as-new-ceo",
+      "category": "networking",
+      "event_type": "other",
+      "excerpt": "Ahmed Essam will take over from April 1, 2027",
+      "exclusion_reason": "Relevance score is below the active-review threshold.",
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-11T15:46:30Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "Relevant networking topic (+28).",
+        "Relevance score is below the active-review threshold."
+      ],
+      "relevance_score": 28,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/fiber-firm-exa-infrastructure-appoints-former-vodafone-uk-chief-ahmed-essam-as-new-ceo/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/fiber-firm-exa-infrastructure-appoints-former-vodafone-uk-chief-ahmed-essam-as-new-ceo/",
+      "title": "Fiber firm Exa Infrastructure appoints former Vodafone UK chief Ahmed Essam as new CEO"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents",
+      "category": "robotics",
+      "event_type": "other",
+      "excerpt": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu. The post Teradyne Robotics sues China’s Dobot over cobot patents appeared first on The Robot Report .",
+      "exclusion_reason": "Relevance score is below the active-review threshold.",
+      "feed_url": "https://www.therobotreport.com/feed/",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-10T16:27:27Z",
+      "publisher": "The Robot Report",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Relevance score is below the active-review threshold."
+      ],
+      "relevance_score": 28,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "the-robot-report",
+      "source_url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+      "stable_id": "the-robot-report:https://www.therobotreport.com/?p=590456",
+      "title": "Teradyne Robotics sues China’s Dobot over cobot patents"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm",
+      "category": "robotics",
+      "event_type": "other",
+      "excerpt": "Over the Thanksgiving season, Neuralink users were able to use the company's technology to independently control robotic arms. The post Inside Neuralink’s brain-controlled robot arm appeared first on The Robot Report .",
+      "exclusion_reason": "Relevance score is below the active-review threshold.",
+      "feed_url": "https://www.therobotreport.com/feed/",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-09T19:41:35Z",
+      "publisher": "The Robot Report",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Relevance score is below the active-review threshold."
+      ],
+      "relevance_score": 28,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "the-robot-report",
+      "source_url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
+      "stable_id": "the-robot-report:https://www.therobotreport.com/?p=590446",
+      "title": "Inside Neuralink’s brain-controlled robot arm"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones",
+      "category": "robotics",
+      "event_type": "other",
+      "excerpt": "“It was just unbelievably exciting. The patient not only did well but was discharged very quickly and was stone free.\" The post A surgeon’s take on J&J’s Monarch robot for kidney stones appeared first on The Robot Report .",
+      "exclusion_reason": "Relevance score is below the active-review threshold.",
+      "feed_url": "https://www.therobotreport.com/feed/",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-09T15:40:38Z",
+      "publisher": "The Robot Report",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Relevance score is below the active-review threshold."
+      ],
+      "relevance_score": 28,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "the-robot-report",
+      "source_url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
+      "stable_id": "the-robot-report:https://www.therobotreport.com/?p=590442",
+      "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training",
+      "category": "robotics",
+      "event_type": "other",
+      "excerpt": "1HMX’s Nexus turns small batches of biomechanically accurate human demonstrations into scalable, multimodal training data for humanoid robots. The post Why biomechanical accuracy matters more than photorealism in humanoid training appeared first on The Robot Report .",
+      "exclusion_reason": "Relevance score is below the active-review threshold.",
+      "feed_url": "https://www.therobotreport.com/feed/",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-09T00:01:30Z",
+      "publisher": "The Robot Report",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Relevance score is below the active-review threshold."
+      ],
+      "relevance_score": 28,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "the-robot-report",
+      "source_url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+      "stable_id": "the-robot-report:https://www.therobotreport.com/?p=590435",
+      "title": "Why biomechanical accuracy matters more than photorealism in humanoid training"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber",
+      "category": "robotics",
+      "event_type": "other",
+      "excerpt": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers. The post Inside Motional’s road to driverless robotaxis with Uber appeared first on The Robot Report .",
+      "exclusion_reason": "Relevance score is below the active-review threshold.",
+      "feed_url": "https://www.therobotreport.com/feed/",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-07T18:53:47Z",
+      "publisher": "The Robot Report",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Relevance score is below the active-review threshold."
+      ],
+      "relevance_score": 28,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "the-robot-report",
+      "source_url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+      "stable_id": "the-robot-report:https://www.therobotreport.com/?p=590417",
+      "title": "Inside Motional’s road to driverless robotaxis with Uber"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller",
+      "category": "robotics",
+      "event_type": "other",
+      "excerpt": "UR customers can use Inbolt's technology for tasks ranging from screwdriving and machine tending to rack loading and depalletizing. The post Inbolt 3D vision runs on Universal Robots’ Gen 7 controller appeared first on The Robot Report .",
+      "exclusion_reason": "Relevance score is below the active-review threshold.",
+      "feed_url": "https://www.therobotreport.com/feed/",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-04T19:25:21Z",
+      "publisher": "The Robot Report",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Relevance score is below the active-review threshold."
+      ],
+      "relevance_score": 28,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "the-robot-report",
+      "source_url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+      "stable_id": "the-robot-report:https://www.therobotreport.com/?p=590383",
+      "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/samsung-powers-verizon-toward-6g-with-vran-deployment",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "AI-RAN efforts powered by Granite Rapids",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-11T16:33:22Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/samsung-powers-verizon-toward-6g-with-vran-deployment/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/samsung-powers-verizon-toward-6g-with-vran-deployment/",
+      "title": "Samsung powers Verizon toward 6G with vRAN deployment"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/zutacore-extends-series-c-funding-adds-ntt-and-mitsubishi-as-investors",
+      "category": "other",
+      "event_type": "investment_or_funding",
+      "excerpt": "Adds $25 million to original $100 million round",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-11T16:32:59Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/zutacore-extends-series-c-funding-adds-ntt-and-mitsubishi-as-investors/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/zutacore-extends-series-c-funding-adds-ntt-and-mitsubishi-as-investors/",
+      "title": "ZutaCore extends Series C funding - adds NTT and Mitsubishi as investors"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems",
+      "category": "ai_semiconductors",
+      "event_type": "other",
+      "excerpt": "Hopes the efforts will prevent chips illegally being sold on to China",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-11T16:26:49Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/",
+      "title": "Nvidia to stop selling GPUs to some \"regional cloud providers,\" will instead supply \"integrated computer systems\""
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Aussie operator looking around for potential buyer or investor",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-11T16:16:16Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover/",
+      "title": "NextDC board unimpressed with Digital Realty and Goodman attempts at stealth takeover"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/opinions/rear-door-heat-exchangers-explained-cooling-capacity-applications-and-key-considerations",
+      "category": "data_centers",
+      "event_type": "capacity_or_construction",
+      "excerpt": "RDHx solutions offer a flexible, scalable cooling approach for high-performance computing (HPC) and AI workloads in both existing and new data centers",
+      "exclusion_reason": "Marked as sponsored or promotional content.",
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-11T16:00:00Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "Marked as sponsored or promotional content."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/opinions/rear-door-heat-exchangers-explained-cooling-capacity-applications-and-key-considerations/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/opinions/rear-door-heat-exchangers-explained-cooling-capacity-applications-and-key-considerations/",
+      "title": "Sponsored: Rear-door heat exchangers explained: Cooling capacity, applications, and key considerations"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/eutelsat-launches-32-next-gen-oneweb-broadband-satellites",
+      "category": "other",
+      "event_type": "product_or_technology",
+      "excerpt": "The launch took place on December 7 in California",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-11T15:53:41Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/eutelsat-launches-32-next-gen-oneweb-broadband-satellites/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/eutelsat-launches-32-next-gen-oneweb-broadband-satellites/",
+      "title": "Eutelsat launches 32 next gen OneWeb broadband satellites"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/opinions/after-the-grid-date-who-reads-the-first-fault",
+      "category": "energy_power",
+      "event_type": "other",
+      "excerpt": "And a look into how these faults can be managed",
+      "exclusion_reason": "Energy coverage lacks a meaningful link to AI compute infrastructure.",
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-11T15:29:30Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "Energy coverage lacks a meaningful link to AI compute infrastructure."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/opinions/after-the-grid-date-who-reads-the-first-fault/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/opinions/after-the-grid-date-who-reads-the-first-fault/",
+      "title": "After the grid date, who reads the first fault?"
+    },
+    {
+      "affected_tickers": [
+        "GOOGL"
+      ],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Signed a PPA with Google last year",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [
+        "Alphabet"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-11T12:41:01Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois/",
+      "title": "I Squared-backed LCI reaches FID on 400MW Google-linked gas and CCS plant in Illinois"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/apple-signs-100mw-offshore-wind-ppa-with-enbw-in-germany",
+      "category": "energy_power",
+      "event_type": "other",
+      "excerpt": "Also inks solar PPA with ib vogt",
+      "exclusion_reason": "Energy coverage lacks a meaningful link to AI compute infrastructure.",
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-11T12:03:43Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "Energy coverage lacks a meaningful link to AI compute infrastructure."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/apple-signs-100mw-offshore-wind-ppa-with-enbw-in-germany/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/apple-signs-100mw-offshore-wind-ppa-with-enbw-in-germany/",
+      "title": "Apple signs 100MW offshore wind PPA with EnBW in Germany"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/two-more-buildings-topped-out-at-project-jupiter-campus-in-new-mexico",
+      "category": "other",
+      "event_type": "capacity_or_construction",
+      "excerpt": "First building topped out October",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-11T11:19:59Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/two-more-buildings-topped-out-at-project-jupiter-campus-in-new-mexico/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/two-more-buildings-topped-out-at-project-jupiter-campus-in-new-mexico/",
+      "title": "Two more buildings topped out at Project Jupiter campus in New Mexico"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Alaska's transportation fuel market is heavily influenced by its vast geography, subarctic climate, and rugged terrain. Jet fuel demand is particularly strong in Alaska because air travel is necessary to connect remote communities. Distillate fuel demand, which includes diesel fuel demand, in Alaska is boosted by oil production and resource extraction, as well as marine transport, which plays a critical role in…",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-09T14:00:00Z",
+      "publisher": "U.S. Energy Information Administration",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "eia-today-in-energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "stable_id": "eia-today-in-energy:https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska"
+    },
+    {
+      "affected_tickers": [
+        "AMD"
+      ],
+      "canonical_url": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+      "category": "other",
+      "event_type": "product_or_technology",
+      "excerpt": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://ir.amd.com/news-events/press-releases/rss",
+      "mentioned_companies": [
+        "Advanced Micro Devices"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-08T21:05:00Z",
+      "publisher": "Advanced Micro Devices, Inc. (AMD)",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "amd-investor-relations",
+      "source_url": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+      "stable_id": "amd-investor-relations:https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+      "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-08T16:12:03Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via pipeline from Southern California, New Mexico, and Texas.",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-08T14:00:00Z",
+      "publisher": "U.S. Energy Information Administration",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "eia-today-in-energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
+      "stable_id": "eia-today-in-energy:https://www.eia.gov/todayinenergy/detail.php?id=68604",
+      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries"
+    },
+    {
+      "affected_tickers": [
+        "EQIX"
+      ],
+      "canonical_url": "https://investor.equinix.com/news-events/press-releases/detail/1133/u-p-d-a-t-e---equinix-inc",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "/U P D A T E - Equinix, Inc./",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://investor.equinix.com/news-events/press-releases/rss",
+      "mentioned_companies": [
+        "Equinix"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-08T13:01:00Z",
+      "publisher": "Equinix, Inc. (EQIX)",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "equinix-investor-relations",
+      "source_url": "https://investor.equinix.com/news-events/press-releases/detail/1133/u-p-d-a-t-e---equinix-inc",
+      "stable_id": "equinix-investor-relations:https://investor.equinix.com/news-events/press-releases/detail/1133/u-p-d-a-t-e---equinix-inc",
+      "title": "/U P D A T E - Equinix, Inc./"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-07T22:09:17Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "category": "other",
+      "event_type": "capacity_or_construction",
+      "excerpt": "The Pacific Northwest (PNW) is home to one of the West Coast's most important refining centers, supplying Washington and Oregon as well as other West Coast states with transportation fuels such as gasoline, distillate fuel oil, and jet fuel. The PNW's five refineries are all located along Washington's Puget Sound. Combined, their atmospheric distillation capacity totals around 650,000 barrels per calendar day (a…",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-07T14:00:00Z",
+      "publisher": "U.S. Energy Information Administration",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "eia-today-in-energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "stable_id": "eia-today-in-energy:https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "title": "Pacific Northwest refineries supply transportation fuel across the West Coast"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
+      "category": "ai_semiconductors",
+      "event_type": "other",
+      "excerpt": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-03T23:53:06Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
+      "category": "other",
+      "event_type": "capacity_or_construction",
+      "excerpt": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, […]",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-03T17:43:50Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, senior director and global head of business […]",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-03T16:00:33Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+      "category": "energy_power",
+      "event_type": "other",
+      "excerpt": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space cooling demand. Increases in generation from natural gas and renewables met the elevated demand.",
+      "exclusion_reason": "Energy coverage lacks a meaningful link to AI compute infrastructure.",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-03T14:00:00Z",
+      "publisher": "U.S. Energy Information Administration",
+      "relevance_reasons": [
+        "Energy coverage lacks a meaningful link to AI compute infrastructure."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "eia-today-in-energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+      "stable_id": "eia-today-in-energy:https://www.eia.gov/todayinenergy/detail.php?id=68564",
+      "title": "Natural gas generation set summer record as renewables gained market share"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Safety and capability aren’t a trade-off. NVIDIA founder and CEO Jensen Huang made that case Wednesday at GTC Washington, D.C., joining “Advancing Safety and Security in the Age of Agents,” a panel discussion featuring leaders from NVIDIA, Hugging Face, CrowdStrike, Palantir and the U.S. Department of War. Huang walked onstage to cheers. “It’s so nice […]",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-02T19:50:00Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+      "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Nevada relies on neighboring states to supply its markets with transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel. With only one relatively small refinery, the state's major metropolitan areas are primarily supplied with pipeline fuel shipments from California and Utah.",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-02T14:00:00Z",
+      "publisher": "U.S. Energy Information Administration",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "eia-today-in-energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+      "stable_id": "eia-today-in-energy:https://www.eia.gov/todayinenergy/detail.php?id=68546",
+      "title": "Nevada relies on neighboring states for its transport fuels"
+    },
+    {
+      "affected_tickers": [
+        "EQIX"
+      ],
+      "canonical_url": "https://investor.equinix.com/news-events/press-releases/detail/1132/media-alert-equinix-to-speak-at-upcoming-investor",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "MEDIA ALERT: Equinix to Speak at Upcoming Investor Conference",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://investor.equinix.com/news-events/press-releases/rss",
+      "mentioned_companies": [
+        "Equinix"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-02T13:01:00Z",
+      "publisher": "Equinix, Inc. (EQIX)",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "equinix-investor-relations",
+      "source_url": "https://investor.equinix.com/news-events/press-releases/detail/1132/media-alert-equinix-to-speak-at-upcoming-investor",
+      "stable_id": "equinix-investor-relations:https://investor.equinix.com/news-events/press-releases/detail/1132/media-alert-equinix-to-speak-at-upcoming-investor",
+      "title": "MEDIA ALERT: Equinix to Speak at Upcoming Investor Conference"
+    },
+    {
+      "affected_tickers": [
+        "AMD"
+      ],
+      "canonical_url": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://ir.amd.com/news-events/press-releases/rss",
+      "mentioned_companies": [
+        "Advanced Micro Devices"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-02T09:00:00Z",
+      "publisher": "Advanced Micro Devices, Inc. (AMD)",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "amd-investor-relations",
+      "source_url": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+      "stable_id": "amd-investor-relations:https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+      "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+      "category": "other",
+      "event_type": "capacity_or_construction",
+      "excerpt": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-01T23:13:57Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
+      "category": "other",
+      "event_type": "acquisition_or_partnership",
+      "excerpt": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-01T22:23:50Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+      "category": "other",
+      "event_type": "capacity_or_construction",
+      "excerpt": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren't just critical for supplying the state—they also move transportation fuels between islands.",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-12-01T14:00:00Z",
+      "publisher": "U.S. Energy Information Administration",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "eia-today-in-energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+      "stable_id": "eia-today-in-energy:https://www.eia.gov/todayinenergy/detail.php?id=68545",
+      "title": "Hawaii imports fuel to supplement its lone oil refinery"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
+      "category": "other",
+      "event_type": "capacity_or_construction",
+      "excerpt": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-01T10:00:47Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research",
+      "category": "energy_power",
+      "event_type": "capacity_or_construction",
+      "excerpt": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed […]",
+      "exclusion_reason": "Energy coverage lacks a meaningful link to AI compute infrastructure.",
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-01T10:00:31Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "Energy coverage lacks a meaningful link to AI compute infrastructure."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers",
+      "category": "other",
+      "event_type": "acquisition_or_partnership",
+      "excerpt": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creating jobs across skilled trades, […]",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-12-01T10:00:05Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
+      "category": "other",
+      "event_type": "product_or_technology",
+      "excerpt": "California is the anchor of the transportation fuels market for the West Coast of the United States—also known as Petroleum Administration for Defense District 5 (PADD 5). Our recently released study on West Coast Transportation Fuel Markets examines the market transformations ongoing in PADD 5 and California's large role within the market.",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-11-30T14:00:00Z",
+      "publisher": "U.S. Energy Information Administration",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "eia-today-in-energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
+      "stable_id": "eia-today-in-energy:https://www.eia.gov/todayinenergy/detail.php?id=68544",
+      "title": "California is a large and changing fuel market"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
+      "category": "energy_power",
+      "event_type": "other",
+      "excerpt": "The world generated 31.8 trillion kilowatthours (kWh) of electricity in 2025, more than double the 15.1 trillion kWh generated in 2000, according to our recently updated International Energy Statistics data. This growth in global electricity generation is driven by increasing electricity demand from global population and economic growth, and an increase in global median household income.",
+      "exclusion_reason": "Energy coverage lacks a meaningful link to AI compute infrastructure.",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-11-27T14:00:00Z",
+      "publisher": "U.S. Energy Information Administration",
+      "relevance_reasons": [
+        "Energy coverage lacks a meaningful link to AI compute infrastructure."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "eia-today-in-energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
+      "stable_id": "eia-today-in-energy:https://www.eia.gov/todayinenergy/detail.php?id=68525",
+      "title": "Global electricity generation more than doubled from 2000 to 2025"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
+      "category": "energy_power",
+      "event_type": "other",
+      "excerpt": "To compare production and consumption across different resources, we convert to a common energy metric, British thermal units (Btu), which typically measures the heat content of the fuels such as petroleum, natural gas, and coal that are burned for energy. For energy sources such as hydropower, wind, solar, and geothermal that aren't combusted to create energy, we apply a constant conversion factor based on the…",
+      "exclusion_reason": "Energy coverage lacks a meaningful link to AI compute infrastructure.",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-11-25T14:00:00Z",
+      "publisher": "U.S. Energy Information Administration",
+      "relevance_reasons": [
+        "Energy coverage lacks a meaningful link to AI compute infrastructure."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "eia-today-in-energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
+      "stable_id": "eia-today-in-energy:https://www.eia.gov/todayinenergy/detail.php?id=68504",
+      "title": "How does EIA compare different types of energy?"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.eia.gov/todayinenergy/detail.php?id=",
+      "category": "energy_power",
+      "event_type": "other",
+      "excerpt": "Collective oil shipments through key chokepoints around the Middle East increased by 19% in the third quarter of 2026 (3Q26), according to our recently published Global Energy Security Data.",
+      "exclusion_reason": "Energy coverage lacks a meaningful link to AI compute infrastructure.",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-11-19T14:00:00Z",
+      "publisher": "U.S. Energy Information Administration",
+      "relevance_reasons": [
+        "Energy coverage lacks a meaningful link to AI compute infrastructure."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "eia-today-in-energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=",
+      "stable_id": "eia-today-in-energy:https://www.eia.gov/todayinenergy/detail.php?id=",
+      "title": "Oil flows through Middle East chokepoints increased in the third quarter"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.eia.gov/todayinenergy/detail.php?id=68484",
+      "category": "other",
+      "event_type": "product_or_technology",
+      "excerpt": "Working natural gas in storage in the Lower 48 states ended the natural gas injection season at 3,810 billion cubic feet (Bcf), exceeding the five-year average by almost 2%, according to estimates based on data from our Weekly Natural Gas Storage Report released on November 12. Injection season runs April 1–October 31, the months of typically lower natural gas demand.",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-11-18T14:00:00Z",
+      "publisher": "U.S. Energy Information Administration",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "eia-today-in-energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68484",
+      "stable_id": "eia-today-in-energy:https://www.eia.gov/todayinenergy/detail.php?id=68484",
+      "title": "U.S. natural gas inventories end injection season above normal levels"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.eia.gov/todayinenergy/detail.php?id=68464",
+      "category": "energy_power",
+      "event_type": "other",
+      "excerpt": "EIA uses over 60 surveys to collect data on the U.S. energy sector's supply and demand. In theory, supply and demand should balance. In practice, we often have small differences between our total supply and total demand figures.",
+      "exclusion_reason": "Energy coverage lacks a meaningful link to AI compute infrastructure.",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-11-17T14:00:00Z",
+      "publisher": "U.S. Energy Information Administration",
+      "relevance_reasons": [
+        "Energy coverage lacks a meaningful link to AI compute infrastructure."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "eia-today-in-energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68464",
+      "stable_id": "eia-today-in-energy:https://www.eia.gov/todayinenergy/detail.php?id=68464",
+      "title": "How does EIA account for small differences between energy supply and demand data?"
+    },
+    {
+      "affected_tickers": [
+        "AMD"
+      ],
+      "canonical_url": "https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "AMD-Powered Lux Supercomputer Opens to Scientific Users at Oak Ridge, Becoming First AI Factory for DOE’s Genesis Mission",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://ir.amd.com/news-events/press-releases/rss",
+      "mentioned_companies": [
+        "Advanced Micro Devices"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-11-16T19:00:00Z",
+      "publisher": "Advanced Micro Devices, Inc. (AMD)",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "amd-investor-relations",
+      "source_url": "https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
+      "stable_id": "amd-investor-relations:https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
+      "title": "AMD-Powered Lux Supercomputer Opens to Scientific Users at Oak Ridge, Becoming First AI Factory for DOE’s Genesis Mission"
+    },
+    {
+      "affected_tickers": [
+        "AMD"
+      ],
+      "canonical_url": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs",
+      "category": "other",
+      "event_type": "acquisition_or_partnership",
+      "excerpt": "AMD Completes Acquisition of World Labs",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://ir.amd.com/news-events/press-releases/rss",
+      "mentioned_companies": [
+        "Advanced Micro Devices"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-11-16T14:05:00Z",
+      "publisher": "Advanced Micro Devices, Inc. (AMD)",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "amd-investor-relations",
+      "source_url": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs",
+      "stable_id": "amd-investor-relations:https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs",
+      "title": "AMD Completes Acquisition of World Labs"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.eia.gov/todayinenergy/detail.php?id=68445",
+      "category": "energy_power",
+      "event_type": "other",
+      "excerpt": "Prolonged drought conditions affecting the Colorado River Basin led to record low hydropower generation this summer in the Southwestern electricity supply region, which includes Arizona, New Mexico, and small parts of Nevada and California. Hydropower generation from April through August 2026 was 19% lower than during the same period last year and 28% lower than the 10-year average, according to the latest data…",
+      "exclusion_reason": "Energy coverage lacks a meaningful link to AI compute infrastructure.",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-11-13T14:00:00Z",
+      "publisher": "U.S. Energy Information Administration",
+      "relevance_reasons": [
+        "Energy coverage lacks a meaningful link to AI compute infrastructure."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "eia-today-in-energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68445",
+      "stable_id": "eia-today-in-energy:https://www.eia.gov/todayinenergy/detail.php?id=68445",
+      "title": "Hydropower generation in the Southwest fell to record lows this summer"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.eia.gov/todayinenergy/detail.php?id=68444",
+      "category": "energy_power",
+      "event_type": "earnings_or_guidance",
+      "excerpt": "After decades of decline, crude oil production in Alaska is growing, driven by two projects on Alaska's North Slope. In our latest Short-Term Energy Outlook, we expect a 23,000 barrels per day (b/d) (6%) increase in 2026, followed by a 60,000 b/d (13%) rise in 2027. At a forecast 505,000 b/d in 2027, output would be the most since 2014.",
+      "exclusion_reason": "Energy coverage lacks a meaningful link to AI compute infrastructure.",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-11-12T14:00:00Z",
+      "publisher": "U.S. Energy Information Administration",
+      "relevance_reasons": [
+        "Energy coverage lacks a meaningful link to AI compute infrastructure."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "eia-today-in-energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68444",
+      "stable_id": "eia-today-in-energy:https://www.eia.gov/todayinenergy/detail.php?id=68444",
+      "title": "EIA forecasts Alaskan crude oil production to grow 13% in 2027"
+    },
+    {
+      "affected_tickers": [
+        "AMD"
+      ],
+      "canonical_url": "https://ir.amd.com/news-events/press-releases/detail/1305/amd-showcases-6th-gen-amd-epyc-processors-to-lead-next-era-of-ai-and-enterprise-computing",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "AMD Showcases 6th Gen AMD EPYC Processors to Lead Next Era of AI and Enterprise Computing",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://ir.amd.com/news-events/press-releases/rss",
+      "mentioned_companies": [
+        "Advanced Micro Devices"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-11-10T17:00:00Z",
+      "publisher": "Advanced Micro Devices, Inc. (AMD)",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "amd-investor-relations",
+      "source_url": "https://ir.amd.com/news-events/press-releases/detail/1305/amd-showcases-6th-gen-amd-epyc-processors-to-lead-next-era-of-ai-and-enterprise-computing",
+      "stable_id": "amd-investor-relations:https://ir.amd.com/news-events/press-releases/detail/1305/amd-showcases-6th-gen-amd-epyc-processors-to-lead-next-era-of-ai-and-enterprise-computing",
+      "title": "AMD Showcases 6th Gen AMD EPYC Processors to Lead Next Era of AI and Enterprise Computing"
+    },
+    {
+      "affected_tickers": [
+        "EQIX"
+      ],
+      "canonical_url": "https://investor.equinix.com/news-events/press-releases/detail/1131/equinix-issues-2-5-billion-in-green-bonds-to-advance",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Equinix Issues €2.5 Billion in Green Bonds to Advance Sustainability Initiatives",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://investor.equinix.com/news-events/press-releases/rss",
+      "mentioned_companies": [
+        "Equinix"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-11-10T13:01:00Z",
+      "publisher": "Equinix, Inc. (EQIX)",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "equinix-investor-relations",
+      "source_url": "https://investor.equinix.com/news-events/press-releases/detail/1131/equinix-issues-2-5-billion-in-green-bonds-to-advance",
+      "stable_id": "equinix-investor-relations:https://investor.equinix.com/news-events/press-releases/detail/1131/equinix-issues-2-5-billion-in-green-bonds-to-advance",
+      "title": "Equinix Issues €2.5 Billion in Green Bonds to Advance Sustainability Initiatives"
+    },
+    {
+      "affected_tickers": [
+        "AMD"
+      ],
+      "canonical_url": "https://ir.amd.com/news-events/press-releases/detail/1304/amd-epyc-expands-its-leadership-at-the-foundation-of-ai",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "AMD EPYC Expands Its Leadership at the Foundation of AI",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://ir.amd.com/news-events/press-releases/rss",
+      "mentioned_companies": [
+        "Advanced Micro Devices"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-11-09T13:00:00Z",
+      "publisher": "Advanced Micro Devices, Inc. (AMD)",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "amd-investor-relations",
+      "source_url": "https://ir.amd.com/news-events/press-releases/detail/1304/amd-epyc-expands-its-leadership-at-the-foundation-of-ai",
+      "stable_id": "amd-investor-relations:https://ir.amd.com/news-events/press-releases/detail/1304/amd-epyc-expands-its-leadership-at-the-foundation-of-ai",
+      "title": "AMD EPYC Expands Its Leadership at the Foundation of AI"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.eia.gov/todayinenergy/detail.php?id=68425",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "In July 2026, U.S. imports of crude oil from Venezuela averaged 701,000 barrels per day (b/d), the most since May 2017, before decreasing to 655,000 b/d in August, according to data published in our Petroleum Supply Monthly",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-11-06T14:00:00Z",
+      "publisher": "U.S. Energy Information Administration",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "eia-today-in-energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68425",
+      "stable_id": "eia-today-in-energy:https://www.eia.gov/todayinenergy/detail.php?id=68425",
+      "title": "U.S. crude oil imports from Venezuela in July were highest since 2017"
+    },
+    {
+      "affected_tickers": [
+        "EQIX"
+      ],
+      "canonical_url": "https://investor.equinix.com/news-events/press-releases/detail/1130/equinix-opens-sg6-in-singapore-expanding-ai-ready-capacity",
+      "category": "other",
+      "event_type": "capacity_or_construction",
+      "excerpt": "Equinix Opens SG6 in Singapore, Expanding AI-Ready Capacity in One of Asia-Pacific's Most Connected Markets",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://investor.equinix.com/news-events/press-releases/rss",
+      "mentioned_companies": [
+        "Equinix"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-11-06T08:32:00Z",
+      "publisher": "Equinix, Inc. (EQIX)",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "equinix-investor-relations",
+      "source_url": "https://investor.equinix.com/news-events/press-releases/detail/1130/equinix-opens-sg6-in-singapore-expanding-ai-ready-capacity",
+      "stable_id": "equinix-investor-relations:https://investor.equinix.com/news-events/press-releases/detail/1130/equinix-opens-sg6-in-singapore-expanding-ai-ready-capacity",
+      "title": "Equinix Opens SG6 in Singapore, Expanding AI-Ready Capacity in One of Asia-Pacific's Most Connected Markets"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.eia.gov/todayinenergy/detail.php?id=68424",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Particularly high refinery margins for distillate fuel oil and jet fuel have contributed to shifts in the refinery yields of major products in 2026. Data from our latest Petroleum Supply Monthly—which includes data through August 2026—indicate refinery yields of gasoline have decreased significantly this year to support increased production of distillate fuel oil and jet fuel, sometimes referred to as middle…",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-11-05T14:00:00Z",
+      "publisher": "U.S. Energy Information Administration",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "eia-today-in-energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68424",
+      "stable_id": "eia-today-in-energy:https://www.eia.gov/todayinenergy/detail.php?id=68424",
+      "title": "Refineries have shifted production away from gasoline to middle distillates"
+    },
+    {
+      "affected_tickers": [
+        "AMD"
+      ],
+      "canonical_url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "AMD Reports Third Quarter 2026 Financial Results",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://ir.amd.com/news-events/press-releases/rss",
+      "mentioned_companies": [
+        "Advanced Micro Devices"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-11-03T21:15:00Z",
+      "publisher": "Advanced Micro Devices, Inc. (AMD)",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "amd-investor-relations",
+      "source_url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+      "stable_id": "amd-investor-relations:https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+      "title": "AMD Reports Third Quarter 2026 Financial Results"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.eia.gov/todayinenergy/detail.php?id=68404",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Global crude oil refinery inputs fell by 4.8 million barrels per day (b/d) in the second quarter of 2026 (2Q26), or 6%, following the start of conflict in late February in the Middle East, according to data from Kpler. Throughput then increased by 1.8 million b/d in the third quarter, primarily as refiners in the region adjusted to new trade flows.",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2026-11-03T14:00:00Z",
+      "publisher": "U.S. Energy Information Administration",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "eia-today-in-energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68404",
+      "stable_id": "eia-today-in-energy:https://www.eia.gov/todayinenergy/detail.php?id=68404",
+      "title": "Global refinery inputs fell sharply in the second quarter of 2026 before modest recovery"
+    },
+    {
+      "affected_tickers": [
+        "EQIX"
+      ],
+      "canonical_url": "https://investor.equinix.com/news-events/press-releases/detail/1129/equinix-declares-quarterly-dividend-on-its-common-stock",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Equinix Declares Quarterly Dividend on Its Common Stock",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://investor.equinix.com/news-events/press-releases/rss",
+      "mentioned_companies": [
+        "Equinix"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-10-28T20:10:00Z",
+      "publisher": "Equinix, Inc. (EQIX)",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "equinix-investor-relations",
+      "source_url": "https://investor.equinix.com/news-events/press-releases/detail/1129/equinix-declares-quarterly-dividend-on-its-common-stock",
+      "stable_id": "equinix-investor-relations:https://investor.equinix.com/news-events/press-releases/detail/1129/equinix-declares-quarterly-dividend-on-its-common-stock",
+      "title": "Equinix Declares Quarterly Dividend on Its Common Stock"
+    },
+    {
+      "affected_tickers": [
+        "EQIX"
+      ],
+      "canonical_url": "https://investor.equinix.com/news-events/press-releases/detail/1128/equinix-reports-third-quarter-results-and-raises-2026",
+      "category": "other",
+      "event_type": "earnings_or_guidance",
+      "excerpt": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://investor.equinix.com/news-events/press-releases/rss",
+      "mentioned_companies": [
+        "Equinix"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-10-28T20:05:00Z",
+      "publisher": "Equinix, Inc. (EQIX)",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "equinix-investor-relations",
+      "source_url": "https://investor.equinix.com/news-events/press-releases/detail/1128/equinix-reports-third-quarter-results-and-raises-2026",
+      "stable_id": "equinix-investor-relations:https://investor.equinix.com/news-events/press-releases/detail/1128/equinix-reports-third-quarter-results-and-raises-2026",
+      "title": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance"
+    },
+    {
+      "affected_tickers": [
+        "AMD"
+      ],
+      "canonical_url": "https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure",
+      "category": "energy_power",
+      "event_type": "acquisition_or_partnership",
+      "excerpt": "AMD and Meta Advance Strategic Partnership to Power Meta’s Superintelligence Infrastructure",
+      "exclusion_reason": "Energy coverage lacks a meaningful link to AI compute infrastructure.",
+      "feed_url": "https://ir.amd.com/news-events/press-releases/rss",
+      "mentioned_companies": [
+        "Advanced Micro Devices"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-10-27T13:20:00Z",
+      "publisher": "Advanced Micro Devices, Inc. (AMD)",
+      "relevance_reasons": [
+        "Energy coverage lacks a meaningful link to AI compute infrastructure."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "amd-investor-relations",
+      "source_url": "https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure",
+      "stable_id": "amd-investor-relations:https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure",
+      "title": "AMD and Meta Advance Strategic Partnership to Power Meta’s Superintelligence Infrastructure"
+    },
+    {
+      "affected_tickers": [
+        "AMD"
+      ],
+      "canonical_url": "https://ir.amd.com/news-events/press-releases/detail/1300/amd-to-report-fiscal-third-quarter-2026-financial-results",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "AMD to Report Fiscal Third Quarter 2026 Financial Results",
+      "exclusion_reason": "No covered infrastructure topic matched the article text.",
+      "feed_url": "https://ir.amd.com/news-events/press-releases/rss",
+      "mentioned_companies": [
+        "Advanced Micro Devices"
+      ],
+      "priority": "excluded",
+      "published_at": "2026-10-06T20:15:00Z",
+      "publisher": "Advanced Micro Devices, Inc. (AMD)",
+      "relevance_reasons": [
+        "No covered infrastructure topic matched the article text."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "amd-investor-relations",
+      "source_url": "https://ir.amd.com/news-events/press-releases/detail/1300/amd-to-report-fiscal-third-quarter-2026-financial-results",
+      "stable_id": "amd-investor-relations:https://ir.amd.com/news-events/press-releases/detail/1300/amd-to-report-fiscal-third-quarter-2026-financial-results",
+      "title": "AMD to Report Fiscal Third Quarter 2026 Financial Results"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.energy.gov/cmei/systems/solar-achievements-timeline",
+      "category": "energy_power",
+      "event_type": "capacity_or_construction",
+      "excerpt": "Solar Achievements Timeline jason.kardell@… June 10, 2020 In 2011, the U.S. Department of Energy's (DOE) Solar Energy Technologies Office (SETO) was tasked with achieving the goals of the SunShot Initiative: to drive down the cost of solar electricity to be fully cost-competitive with traditional energy sources by the end of the decade. SunShot builds on a tradition of steady collaboration between DOE's Energy…",
+      "exclusion_reason": "Published more than 365 days before collection.",
+      "feed_url": "https://www.energy.gov/rss.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2020-06-10T14:34:23Z",
+      "publisher": "U.S. Department of Energy",
+      "relevance_reasons": [
+        "Published more than 365 days before collection."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "department-of-energy",
+      "source_url": "https://www.energy.gov/cmei/systems/solar-achievements-timeline",
+      "stable_id": "department-of-energy:4451780 at https://www.energy.gov",
+      "title": "Solar Achievements Timeline"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.energy.gov/ne/timeline-rtg-and-rhu-space-missions",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "A Timeline of RTG and RHU Space Missions Rahlana.Smith@… October 2, 2019",
+      "exclusion_reason": "Published more than 365 days before collection.",
+      "feed_url": "https://www.energy.gov/rss.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2019-10-02T16:43:59Z",
+      "publisher": "U.S. Department of Energy",
+      "relevance_reasons": [
+        "Published more than 365 days before collection."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "department-of-energy",
+      "source_url": "https://www.energy.gov/ne/timeline-rtg-and-rhu-space-missions",
+      "stable_id": "department-of-energy:4300092 at https://www.energy.gov",
+      "title": "A Timeline of RTG and RHU Space Missions"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.energy.gov/srs/savannah-river-site-history-1990-present",
+      "category": "energy_power",
+      "event_type": "other",
+      "excerpt": "Savannah River Site History 1990-Present cameron.brazie… March 5, 2019 The Savannah River Site was constructed during the early 1950s to produce the basic materials used in the fabrication of nuclear weapons, primarily tritium and plutonium-239, in support of our nation's defense programs. Five reactors were built to produce these materials. Also built were a number of support facilities including two chemical…",
+      "exclusion_reason": "Published more than 365 days before collection.",
+      "feed_url": "https://www.energy.gov/rss.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2019-03-05T18:01:20Z",
+      "publisher": "U.S. Department of Energy",
+      "relevance_reasons": [
+        "Published more than 365 days before collection."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "department-of-energy",
+      "source_url": "https://www.energy.gov/srs/savannah-river-site-history-1990-present",
+      "stable_id": "department-of-energy:4065873 at https://www.energy.gov",
+      "title": "Savannah River Site History 1990-Present"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.energy.gov/srs/savannah-river-site-history-1950-1989",
+      "category": "energy_power",
+      "event_type": "other",
+      "excerpt": "Savannah River Site History 1950-1989 maura.long@hq… November 9, 2018 The Savannah River Site was constructed during the early 1950s to produce the basic materials used in the fabrication of nuclear weapons, primarily tritium and plutonium-239, in support of our nation's defense programs. Five reactors were built to produce these materials. Also built were a number of support facilities including two chemical…",
+      "exclusion_reason": "Published more than 365 days before collection.",
+      "feed_url": "https://www.energy.gov/rss.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2018-11-09T19:15:02Z",
+      "publisher": "U.S. Department of Energy",
+      "relevance_reasons": [
+        "Published more than 365 days before collection."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "department-of-energy",
+      "source_url": "https://www.energy.gov/srs/savannah-river-site-history-1950-1989",
+      "stable_id": "department-of-energy:3794871 at https://www.energy.gov",
+      "title": "Savannah River Site History 1950-1989"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.energy.gov/em/secretary-rick-perry-january-2017-december-2019",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Secretary Rick Perry (January 2017-December 2019) renee.saunders… April 19, 2018",
+      "exclusion_reason": "Published more than 365 days before collection.",
+      "feed_url": "https://www.energy.gov/rss.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2018-04-19T13:41:08Z",
+      "publisher": "U.S. Department of Energy",
+      "relevance_reasons": [
+        "Published more than 365 days before collection."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "department-of-energy",
+      "source_url": "https://www.energy.gov/em/secretary-rick-perry-january-2017-december-2019",
+      "stable_id": "department-of-energy:3447057 at https://www.energy.gov",
+      "title": "Secretary Rick Perry (January 2017-December 2019)"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.energy.gov/em/secretary-bill-richardson-1998-2001",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Secretary Bill Richardson (1998-2001) renee.saunders… February 5, 2018",
+      "exclusion_reason": "Published more than 365 days before collection.",
+      "feed_url": "https://www.energy.gov/rss.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2018-02-05T20:59:34Z",
+      "publisher": "U.S. Department of Energy",
+      "relevance_reasons": [
+        "Published more than 365 days before collection."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "department-of-energy",
+      "source_url": "https://www.energy.gov/em/secretary-bill-richardson-1998-2001",
+      "stable_id": "department-of-energy:3281202 at https://www.energy.gov",
+      "title": "Secretary Bill Richardson (1998-2001)"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.energy.gov/em/secretary-federico-pena-march-1997-june-1998",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Secretary Federico Peña (March 1997-June 1998) renee.saunders… February 5, 2018",
+      "exclusion_reason": "Published more than 365 days before collection.",
+      "feed_url": "https://www.energy.gov/rss.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2018-02-05T20:44:41Z",
+      "publisher": "U.S. Department of Energy",
+      "relevance_reasons": [
+        "Published more than 365 days before collection."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "department-of-energy",
+      "source_url": "https://www.energy.gov/em/secretary-federico-pena-march-1997-june-1998",
+      "stable_id": "department-of-energy:3281139 at https://www.energy.gov",
+      "title": "Secretary Federico Peña (March 1997-June 1998)"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.energy.gov/em/secretary-hazel-r-oleary-administration-january-1993-january-1997",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Secretary Hazel R. O'Leary Administration (January 1993-January 1997) renee.saunders… February 1, 2018",
+      "exclusion_reason": "Published more than 365 days before collection.",
+      "feed_url": "https://www.energy.gov/rss.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2018-02-01T19:24:35Z",
+      "publisher": "U.S. Department of Energy",
+      "relevance_reasons": [
+        "Published more than 365 days before collection."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "department-of-energy",
+      "source_url": "https://www.energy.gov/em/secretary-hazel-r-oleary-administration-january-1993-january-1997",
+      "stable_id": "department-of-energy:3253112 at https://www.energy.gov",
+      "title": "Secretary Hazel R. O'Leary Administration (January 1993-January 1997)"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.energy.gov/em/secretary-ernest-moniz-ii-august-2015-january-2017",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Secretary Ernest Moniz II (August 2015-January 2017) renee.saunders… December 18, 2017",
+      "exclusion_reason": "Published more than 365 days before collection.",
+      "feed_url": "https://www.energy.gov/rss.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2017-12-18T16:52:43Z",
+      "publisher": "U.S. Department of Energy",
+      "relevance_reasons": [
+        "Published more than 365 days before collection."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "department-of-energy",
+      "source_url": "https://www.energy.gov/em/secretary-ernest-moniz-ii-august-2015-january-2017",
+      "stable_id": "department-of-energy:3123627 at https://www.energy.gov",
+      "title": "Secretary Ernest Moniz II (August 2015-January 2017)"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.energy.gov/em/secretary-ernest-moniz-i-may-2013-july-2015",
+      "category": "other",
+      "event_type": "other",
+      "excerpt": "Secretary Ernest Moniz I (May 2013-July 2015) renee.saunders… December 7, 2017",
+      "exclusion_reason": "Published more than 365 days before collection.",
+      "feed_url": "https://www.energy.gov/rss.xml",
+      "mentioned_companies": [],
+      "priority": "excluded",
+      "published_at": "2017-12-07T19:35:07Z",
+      "publisher": "U.S. Department of Energy",
+      "relevance_reasons": [
+        "Published more than 365 days before collection."
+      ],
+      "relevance_score": 0,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "department-of-energy",
+      "source_url": "https://www.energy.gov/em/secretary-ernest-moniz-i-may-2013-july-2015",
+      "stable_id": "department-of-energy:3068474 at https://www.energy.gov",
+      "title": "Secretary Ernest Moniz I (May 2013-July 2015)"
+    }
+  ],
+  "items": [
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida",
+      "category": "data_centers",
+      "event_type": "acquisition_or_partnership",
+      "excerpt": "Company is joining Fontainebleau Digital and Warfield 18 LLC as development partners",
+      "exclusion_reason": null,
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "high",
+      "published_at": "2026-12-11T16:42:01Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "Relevant data centers topic (+35).",
+        "Explicit compute-infrastructure connection (+20).",
+        "Concrete development: acquisition or partnership (+22).",
+        "Quantified investment, capacity, or scale detail (+15)."
+      ],
+      "relevance_score": 92,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/",
+      "title": "CoreWeave plans 192.5MW data center in Indiantown, Florida"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/digital-realty-breaks-ground-on-cyberjaya-data-center",
+      "category": "data_centers",
+      "event_type": "capacity_or_construction",
+      "excerpt": "KUL12 to add 14MW of capacity",
+      "exclusion_reason": null,
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "high",
+      "published_at": "2026-12-11T15:51:40Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "Relevant data centers topic (+35).",
+        "Explicit compute-infrastructure connection (+20).",
+        "Concrete development: capacity or construction (+22).",
+        "Quantified investment, capacity, or scale detail (+15)."
+      ],
+      "relevance_score": 92,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/digital-realty-breaks-ground-on-cyberjaya-data-center/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/digital-realty-breaks-ground-on-cyberjaya-data-center/",
+      "title": "Digital Realty breaks ground on Cyberjaya data center"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26",
+      "category": "data_centers",
+      "event_type": "product_or_technology",
+      "excerpt": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
+      "exclusion_reason": null,
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "high",
+      "published_at": "2026-12-01T22:12:59Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "Relevant data centers topic (+35).",
+        "Explicit compute-infrastructure connection (+20).",
+        "Concrete development: product or technology (+22).",
+        "Identifies a publicly traded or named infrastructure company (+8)."
+      ],
+      "relevance_score": 85,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "title": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/vantage-sells-joburg-data-center-to-african-infrastructure-investment-managers",
+      "category": "data_centers",
+      "event_type": "investment_or_funding",
+      "excerpt": "Vantage to continue to operate facility, AIIM eyes further data center investments in SA",
+      "exclusion_reason": null,
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "medium",
+      "published_at": "2026-12-11T15:48:44Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "Relevant data centers topic (+35).",
+        "Explicit compute-infrastructure connection (+20).",
+        "Concrete development: investment or funding (+22)."
+      ],
+      "relevance_score": 77,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/vantage-sells-joburg-data-center-to-african-infrastructure-investment-managers/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/vantage-sells-joburg-data-center-to-african-infrastructure-investment-managers/",
+      "title": "Vantage sells Jo'burg data center to African Infrastructure Investment Managers"
+    },
+    {
+      "affected_tickers": [
+        "AMD"
+      ],
+      "canonical_url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai",
+      "category": "robotics",
+      "event_type": "acquisition_or_partnership",
+      "excerpt": "The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion. The post AMD acquires robotics simulation developer Robotec.ai appeared first on The Robot Report .",
+      "exclusion_reason": null,
+      "feed_url": "https://www.therobotreport.com/feed/",
+      "mentioned_companies": [
+        "Advanced Micro Devices"
+      ],
+      "priority": "medium",
+      "published_at": "2026-12-07T22:08:42Z",
+      "publisher": "The Robot Report",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Concrete development: acquisition or partnership (+22).",
+        "Quantified investment, capacity, or scale detail (+15).",
+        "Identifies a publicly traded or named infrastructure company (+8)."
+      ],
+      "relevance_score": 73,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "the-robot-report",
+      "source_url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+      "stable_id": "the-robot-report:https://www.therobotreport.com/?p=590428",
+      "title": "AMD acquires robotics simulation developer Robotec.ai"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage",
+      "category": "data_centers",
+      "event_type": "capacity_or_construction",
+      "excerpt": "Will apply to facilities with a capacity of 15MW or more",
+      "exclusion_reason": null,
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "medium",
+      "published_at": "2026-12-11T12:37:45Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "Relevant data centers topic (+35).",
+        "Concrete development: capacity or construction (+22).",
+        "Quantified investment, capacity, or scale detail (+15)."
+      ],
+      "relevance_score": 72,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage/",
+      "title": "New South Wales finalizes rules requiring large data centers to match demand with new renewables and storage"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore",
+      "category": "data_centers",
+      "event_type": "other",
+      "excerpt": "Will be located in Jurong Island Data Center Park",
+      "exclusion_reason": null,
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "medium",
+      "published_at": "2026-12-11T17:23:37Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "Relevant data centers topic (+35).",
+        "Explicit compute-infrastructure connection (+20).",
+        "Quantified investment, capacity, or scale detail (+15)."
+      ],
+      "relevance_score": 70,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
+      "title": "Sea gets approval for 40MW data center in Singapore"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled",
+      "category": "networking",
+      "event_type": "capacity_or_construction",
+      "excerpt": "The development in western Romania failed to secure the requisite power, fiber, and water network connections",
+      "exclusion_reason": null,
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "medium",
+      "published_at": "2026-12-11T16:44:38Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "Relevant networking topic (+28).",
+        "Explicit compute-infrastructure connection (+20).",
+        "Concrete development: capacity or construction (+22)."
+      ],
+      "relevance_score": 70,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/",
+      "title": "Data center project in Reșița, Romania, canceled"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/aws-buys-150-acres-for-data-center-project-in-aurora-colorado",
+      "category": "data_centers",
+      "event_type": "other",
+      "excerpt": "Land was purchased for $78.65m",
+      "exclusion_reason": null,
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "medium",
+      "published_at": "2026-12-11T12:05:26Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "Relevant data centers topic (+35).",
+        "Explicit compute-infrastructure connection (+20).",
+        "Quantified investment, capacity, or scale detail (+15)."
+      ],
+      "relevance_score": 70,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/aws-buys-150-acres-for-data-center-project-in-aurora-colorado/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/aws-buys-150-acres-for-data-center-project-in-aurora-colorado/",
+      "title": "AWS buys 150 acres for data center project in Aurora, Colorado"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26",
+      "category": "data_centers",
+      "event_type": "other",
+      "excerpt": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical minerals. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
+      "exclusion_reason": null,
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "medium",
+      "published_at": "2026-12-02T21:58:18Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "Relevant data centers topic (+35).",
+        "Explicit compute-infrastructure connection (+20).",
+        "Identifies a publicly traded or named infrastructure company (+8)."
+      ],
+      "relevance_score": 63,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
+      "category": "robotics",
+      "event_type": "capacity_or_construction",
+      "excerpt": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]",
+      "exclusion_reason": null,
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "low",
+      "published_at": "2026-12-07T23:05:46Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Concrete development: capacity or construction (+22).",
+        "Identifies a publicly traded or named infrastructure company (+8)."
+      ],
+      "relevance_score": 58,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+      "category": "robotics",
+      "event_type": "product_or_technology",
+      "excerpt": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
+      "exclusion_reason": null,
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "low",
+      "published_at": "2026-12-02T01:19:00Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Concrete development: product or technology (+22).",
+        "Identifies a publicly traded or named infrastructure company (+8)."
+      ],
+      "relevance_score": 58,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
+      "category": "robotics",
+      "event_type": "product_or_technology",
+      "excerpt": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
+      "exclusion_reason": null,
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "low",
+      "published_at": "2026-12-01T10:00:52Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Concrete development: product or technology (+22).",
+        "Identifies a publicly traded or named infrastructure company (+8)."
+      ],
+      "relevance_score": 58,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
+      "category": "robotics",
+      "event_type": "capacity_or_construction",
+      "excerpt": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
+      "exclusion_reason": null,
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "low",
+      "published_at": "2026-12-01T10:00:08Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Concrete development: capacity or construction (+22).",
+        "Identifies a publicly traded or named infrastructure company (+8)."
+      ],
+      "relevance_score": 58,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies"
+    },
+    {
+      "affected_tickers": [
+        "AMZN",
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+      "category": "robotics",
+      "event_type": "other",
+      "excerpt": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
+      "exclusion_reason": null,
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "Amazon",
+        "NVIDIA"
+      ],
+      "priority": "low",
+      "published_at": "2026-12-01T18:00:22Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Explicit compute-infrastructure connection (+20).",
+        "Identifies a publicly traded or named infrastructure company (+8)."
+      ],
+      "relevance_score": 56,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers",
+      "category": "energy_power",
+      "event_type": "other",
+      "excerpt": "Disqualifies 18 proposed projects as part of data center audit",
+      "exclusion_reason": null,
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "low",
+      "published_at": "2026-12-11T16:37:24Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "Relevant energy power topic (+30).",
+        "Explicit compute-infrastructure connection (+20)."
+      ],
+      "relevance_score": 50,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/",
+      "title": "ERCOT projects Texas power demand could double by 2032, driven by data centers"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026",
+      "category": "data_centers",
+      "event_type": "other",
+      "excerpt": "An increase of 18 percent YoY",
+      "exclusion_reason": null,
+      "feed_url": "https://www.datacenterdynamics.com/en/rss/",
+      "mentioned_companies": [],
+      "priority": "low",
+      "published_at": "2026-12-11T12:07:42Z",
+      "publisher": "Data Center Dynamics",
+      "relevance_reasons": [
+        "Relevant data centers topic (+35).",
+        "Quantified investment, capacity, or scale detail (+15)."
+      ],
+      "relevance_score": 50,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "data-center-dynamics",
+      "source_url": "https://www.datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026/",
+      "stable_id": "data-center-dynamics:https://www.datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026/",
+      "title": "Global colocation revenues surpass $20bn in Q3 2026"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics",
+      "category": "robotics",
+      "event_type": "acquisition_or_partnership",
+      "excerpt": "mimic robotics will be joining Black Forest Labs and operate as Black Forest Labs Robotics, the company's dedicated robotics division. The post Black Forest Labs acquires mimic robotics appeared first on The Robot Report .",
+      "exclusion_reason": null,
+      "feed_url": "https://www.therobotreport.com/feed/",
+      "mentioned_companies": [],
+      "priority": "low",
+      "published_at": "2026-12-10T21:46:09Z",
+      "publisher": "The Robot Report",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Concrete development: acquisition or partnership (+22)."
+      ],
+      "relevance_score": 50,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "the-robot-report",
+      "source_url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+      "stable_id": "the-robot-report:https://www.therobotreport.com/?p=590470",
+      "title": "Black Forest Labs acquires mimic robotics"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations",
+      "category": "robotics",
+      "event_type": "product_or_technology",
+      "excerpt": "ARLOG launched an AI-vision robotic piece-picking system that turns AutoStore ports into continuous automated stations for varied warehouse goods. The post ARLOG turns AutoStore ports into 24/7 automated picking stations appeared first on The Robot Report .",
+      "exclusion_reason": null,
+      "feed_url": "https://www.therobotreport.com/feed/",
+      "mentioned_companies": [],
+      "priority": "low",
+      "published_at": "2026-12-09T23:29:14Z",
+      "publisher": "The Robot Report",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Concrete development: product or technology (+22)."
+      ],
+      "relevance_score": 50,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "the-robot-report",
+      "source_url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+      "stable_id": "the-robot-report:https://www.therobotreport.com/?p=590447",
+      "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work",
+      "category": "robotics",
+      "event_type": "investment_or_funding",
+      "excerpt": "Burro is putting its robots to work in rail yards and car lots while continuing to serve growers. It’s investing in simulation to help test its robots across a wider range of environments. The post Burro’s mobile robots finding new fields of work appeared first on The Robot Report .",
+      "exclusion_reason": null,
+      "feed_url": "https://www.therobotreport.com/feed/",
+      "mentioned_companies": [],
+      "priority": "low",
+      "published_at": "2026-12-08T18:44:41Z",
+      "publisher": "The Robot Report",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Concrete development: investment or funding (+22)."
+      ],
+      "relevance_score": 50,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "the-robot-report",
+      "source_url": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
+      "stable_id": "the-robot-report:https://www.therobotreport.com/?p=590432",
+      "title": "Burro’s mobile robots finding new fields of work"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months",
+      "category": "robotics",
+      "event_type": "other",
+      "excerpt": "HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft). The post How Hai Robotics doubled its contracted robots in three months appeared first on The Robot Report .",
+      "exclusion_reason": null,
+      "feed_url": "https://www.therobotreport.com/feed/",
+      "mentioned_companies": [],
+      "priority": "low",
+      "published_at": "2026-12-10T23:49:12Z",
+      "publisher": "The Robot Report",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Quantified investment, capacity, or scale detail (+15)."
+      ],
+      "relevance_score": 43,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "the-robot-report",
+      "source_url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+      "stable_id": "the-robot-report:https://www.therobotreport.com/?p=590451",
+      "title": "How Hai Robotics doubled its contracted robots in three months"
+    },
+    {
+      "affected_tickers": [
+        "NVDA"
+      ],
+      "canonical_url": "https://blogs.nvidia.com/blog/grid-data-centers",
+      "category": "data_centers",
+      "event_type": "other",
+      "excerpt": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
+      "exclusion_reason": null,
+      "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+      "mentioned_companies": [
+        "NVIDIA"
+      ],
+      "priority": "low",
+      "published_at": "2026-12-03T23:41:53Z",
+      "publisher": "NVIDIA Newsroom",
+      "relevance_reasons": [
+        "Relevant data centers topic (+35).",
+        "Identifies a publicly traded or named infrastructure company (+8)."
+      ],
+      "relevance_score": 43,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "nvidia-newsroom",
+      "source_url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "stable_id": "nvidia-newsroom:https://blogs.nvidia.com/blog/grid-data-centers/",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid"
+    },
+    {
+      "affected_tickers": [
+        "AMD"
+      ],
+      "canonical_url": "https://ir.amd.com/news-events/press-releases/detail/1301/introducing-amd-helion-agentic-ai-compute-at-rack-scale",
+      "category": "ai_semiconductors",
+      "event_type": "other",
+      "excerpt": "Introducing AMD Helion, Agentic AI Compute at Rack Scale",
+      "exclusion_reason": null,
+      "feed_url": "https://ir.amd.com/news-events/press-releases/rss",
+      "mentioned_companies": [
+        "Advanced Micro Devices"
+      ],
+      "priority": "low",
+      "published_at": "2026-10-12T13:00:00Z",
+      "publisher": "Advanced Micro Devices, Inc. (AMD)",
+      "relevance_reasons": [
+        "Relevant ai semiconductors topic (+35).",
+        "Identifies a publicly traded or named infrastructure company (+8)."
+      ],
+      "relevance_score": 43,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "amd-investor-relations",
+      "source_url": "https://ir.amd.com/news-events/press-releases/detail/1301/introducing-amd-helion-agentic-ai-compute-at-rack-scale",
+      "stable_id": "amd-investor-relations:https://ir.amd.com/news-events/press-releases/detail/1301/introducing-amd-helion-agentic-ai-compute-at-rack-scale",
+      "title": "Introducing AMD Helion, Agentic AI Compute at Rack Scale"
+    },
+    {
+      "affected_tickers": [],
+      "canonical_url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots",
+      "category": "robotics",
+      "event_type": "other",
+      "excerpt": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. The post How to choose the right perception for mobile robots appeared first on The Robot Report .",
+      "exclusion_reason": null,
+      "feed_url": "https://www.therobotreport.com/feed/",
+      "mentioned_companies": [],
+      "priority": "low",
+      "published_at": "2026-12-05T16:01:05Z",
+      "publisher": "The Robot Report",
+      "relevance_reasons": [
+        "Relevant robotics topic (+28).",
+        "Evergreen or explanatory coverage capped at low priority."
+      ],
+      "relevance_score": 40,
+      "retrieved_at": "2026-12-12T06:35:21Z",
+      "review_status": "unreviewed",
+      "source_id": "the-robot-report",
+      "source_url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+      "stable_id": "the-robot-report:https://www.therobotreport.com/?p=590421",
+      "title": "How to choose the right perception for mobile robots"
+    }
+  ],
+  "schema_version": 2
 }
